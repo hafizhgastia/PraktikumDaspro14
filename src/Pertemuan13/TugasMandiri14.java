@@ -20,7 +20,7 @@ public class TugasMandiri14 {
             }
         }
 
-        double totalAll = 0;
+        double totalSemua = 0;
 
         System.out.println("\nRata-rata per responden:");
         for (int i = 0; i < survei.length; i++) {
@@ -28,7 +28,7 @@ public class TugasMandiri14 {
             for (int j = 0; j < survei[i].length; j++) {
                 total += survei[i][j];
             }
-            totalAll += total;
+            totalSemua += total;
             System.out.println("Responden " + (i + 1) + ": " + total / survei[i].length);
         }
 
@@ -41,6 +41,6 @@ public class TugasMandiri14 {
             System.out.println("Pertanyaan " + (j + 1) + ": " + total / survei.length);
         }
 
-        System.out.println("\nRata-rata keseluruhan: " + totalAll / (survei.length * survei[0].length));
+        System.out.println("\nRata-rata keseluruhan: " + totalSemua / (survei.length * survei[0].length));
     }
 }
