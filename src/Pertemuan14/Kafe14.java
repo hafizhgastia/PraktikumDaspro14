@@ -24,14 +24,27 @@ public class Kafe14 {
         Scanner Hafizh = new Scanner(System.in);
         Menu("Andi", true);
 
-        System.out.print("\nMasukkan nomor nemu yang ingin Anda pesan: ");
-        int pilihanMenu = Hafizh.nextInt();
-        System.out.print("Masukkan jumlah item yang ingin dipesan: ");
-        int banyakItem = Hafizh.nextInt();
+        int totalBayar = 0;
+        String lagi;
 
-        int totalBayar = hitungTotalHarga14(pilihanMenu, banyakItem);
+        do {
+            System.out.print("\nMasukkan nomor menu yang ingin Anda pesan: ");
+            int pilihanMenu = Hafizh.nextInt();
 
-        System.out.println("Total harga untuk pesanan Anda: Rp" +totalBayar);
+            if (pilihanMenu < 1 || pilihanMenu > 6) {
+                System.out.println("Menu tidak tersedia");
+            } else {
+            System.out.print("Masukkan jumlah item yang ingin dipesan: ");
+                int banyakItem = Hafizh.nextInt();
+
+                totalBayar += hitungTotalHarga14(pilihanMenu, banyakItem);
+            }
+
+            System.out.print("Pesan menu lain? (y/n): ");
+            lagi = Hafizh.next();
+        } while (lagi.equalsIgnoreCase("y"));
+
+        System.out.println("Total keseluruhan pesanan: Rp" + totalBayar);
     } 
 
     public static int hitungTotalHarga14(int pilihanMenu, int banyakItem) {
