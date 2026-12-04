@@ -16,4 +16,8 @@ public class Kafe14 {
     public static void main(String[] args) {
         Menu();
     }
+
+    public static int jmlMenu() {
+        return 6;
+    }
 }
