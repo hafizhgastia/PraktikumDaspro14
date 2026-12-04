@@ -44,7 +44,13 @@ public class Kafe14 {
             lagi = Hafizh.next();
         } while (lagi.equalsIgnoreCase("y"));
 
-        System.out.println("Total keseluruhan pesanan: Rp" + totalBayar);
+        System.out.print("Kode promo (jika tidak ada): ");
+        String kode = Hafizh.next();
+        int diskon = hitungDiskon(totalBayar, kode, true);
+
+        System.out.println("Total harga : Rp" + totalBayar);
+        System.out.println("Diskon      : Rp" + diskon);
+        System.out.println("Total bayar : Rp" + (totalBayar - diskon));
     } 
 
     public static int hitungTotalHarga14(int pilihanMenu, int banyakItem) {
@@ -53,4 +59,21 @@ public class Kafe14 {
         int hargaTotal = hargaItem[pilihanMenu - 1]*banyakItem;
         return hargaTotal;
     }
+
+    public static int hitungDiskon(int total, String kodePromo, boolean isMember) {
+    int diskon = 0;
+
+    if (kodePromo.equals("DISKON50")) {
+        diskon += total * 50 / 100;
+    } else if (kodePromo.equals("DISKON30")) {
+        diskon += total * 30 / 100;
+    } else {
+        System.out.println("Kode promo invalid");
+    }
+
+    if (isMember) {
+        diskon += total * 10 / 100;
+    }
+    return diskon;
+}
 }
