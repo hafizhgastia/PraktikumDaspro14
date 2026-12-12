@@ -14,5 +14,7 @@ public class Segitiga14 {
        tinggi = sc .nextInt();
        luas = alas * tinggi / 2;
        System.out.println("Luas segitiga " + luas);
+
+       sc.close();
     }
 }

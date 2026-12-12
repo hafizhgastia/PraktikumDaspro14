@@ -17,6 +17,7 @@ public class Bank14 {
         System.out.println("Bunga adalah " + Bunga);
         System.out.println("Tabungan akhir adalah " + Tabungan_akhir);
 
+        input.close();
     }
 
 }

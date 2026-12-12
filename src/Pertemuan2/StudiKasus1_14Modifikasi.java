@@ -21,7 +21,8 @@ public class StudiKasus1_14Modifikasi {
         System.out.println("Total tunjangan adalah " + Total_tunjangan);
         System.out.println("Total potongan adalah " + Total_potongan);
         System.out.println("Gaji bersih adalah " + Gaji_bersih);
-
+        
+        input.close();
     }
 
 
