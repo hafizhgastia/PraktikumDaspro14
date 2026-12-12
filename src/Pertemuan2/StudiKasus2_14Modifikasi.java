@@ -27,5 +27,6 @@ public class StudiKasus2_14Modifikasi {
         System.out.println("Luas taman adalah " + Luas_taman);
         System.out.println("Luas sisa tanah adalah " + Luas_sisa_tanah);
         
+        input.close();
     }
 }
